@@ -127,3 +127,22 @@ Core technical implementation completed. Documentation and evidence organisation
 ## Disclaimer
 
 This project was developed for educational and defensive cybersecurity learning purposes in a controlled environment.
+
+## Project Screenshots
+
+The following screenshots provide visual evidence of the project implementation.
+
+### Screenshot 1
+![Project Screenshot 1](Screenshot%202026-12-26%20120208.png)
+
+### Screenshot 2
+![Project Screenshot 2](Screenshot%202026-12-26%20120134.png)
+
+### Screenshot 3
+![Project Screenshot 3](Screenshot%202026-12-26%20120104.png)
+
+### Screenshot 4
+![Project Screenshot 4](Screenshot%202026-12-26%20120026.png)
+
+### Screenshot 5
+![Project Screenshot 5](Screenshot%202026-12-26%20115950.png)
